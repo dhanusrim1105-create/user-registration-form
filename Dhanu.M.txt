@@ -1,0 +1,12 @@
+<html>
+<head>
+<title>label example</title>
+</head>
+<body>
+<h2>simple label example</h2>
+<label for="name">name:</label>
+<label for="email">email:</label>
+<input type="email" id="email"><br><br>
+<button>submit</button>
+</body>
+</html>
